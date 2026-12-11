@@ -33,6 +33,8 @@ CAN/LIN data loggers with SD card and optional WiFi, LTE, GPS: [CANedge1](https:
 | [c-cpp-sdk-cansub](https://github.com/CSS-Electronics/c-cpp-sdk-cansub) | C/C++ SDK for the CANsub, incl. bindings for other languages |
 | [qt-cansub](https://github.com/CSS-Electronics/qt-cansub) | Qt 5/6 QSerialBus plugin for the CANsub |
 | [rp1210-cansub](https://github.com/CSS-Electronics/rp1210-cansub) | RP1210 driver (Windows DLL) for the CANsub, incl. J1939 support |
+| [plotjuggler-cansub](https://github.com/CSS-Electronics/plotjuggler-cansub) | PlotJuggler plugin: stream live, DBC-decoded CAN data from the CANsub |
+| [grafana-cansub](https://github.com/CSS-Electronics/grafana-cansub) | Stream live, DBC-decoded CAN signals from the CANsub into Grafana |
 | [can-bus-reverse-engineering-skills](https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills) | Claude Code skills for reverse engineering CAN signals to DBC |
 
 ## CANmod
