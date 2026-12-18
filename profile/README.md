@@ -45,3 +45,9 @@ Sensor-to-CAN modules: [CANmod.gps](https://www.csselectronics.com/products/gps-
 |---|---|
 | [python-can-csscan-serial](https://github.com/CSS-Electronics/python-can-csscan-serial) | python-can integration for the CANmod |
 | [python-can-csscan-mux](https://github.com/CSS-Electronics/python-can-csscan-mux) | python-can mux/demux of CAN data for the CANmod.router |
+
+## Other
+
+| Repository | Description |
+|---|---|
+| [vehicle-can-dbc-files](https://github.com/CSS-Electronics/vehicle-can-dbc-files) | DBC files and UDS/OBD2 request lists for 800+ cars, also in our [vehicle DBC lookup](https://www.csselectronics.com/pages/vehicle-dbc-file-lookup) |
